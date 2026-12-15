@@ -1,4 +1,4 @@
-<img width="3360" height="920" alt="Yong Hwan Cho - GitHub header banner" src="https://github.com/user-attachments/assets/37738d01-6b0c-4bb2-8fc9-b64b6cb63727" />
+<img width="100%" alt="Yong Hwan Cho — IT Operations &amp; Infrastructure · Systems Engineering · Software &amp; AI" src="./assets/banner.svg" />
 
 <div align="center">
 
