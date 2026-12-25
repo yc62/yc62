@@ -1,5 +1,6 @@
 <img width="100%" alt="Yong Hwan Cho, IT Operations and Infrastructure, Calvin University 2027" src="./assets/banner.svg" />
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://yonghwancho-fawn.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yong-hwan-cho/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/y._.hnl33/)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat&logo=Facebook&logoColor=white)](https://www.facebook.com/choyohan2002)
@@ -11,7 +12,7 @@ My path to tech has been shaped by a global perspective. Having lived in Vietnam
 
 Beyond the classroom, I apply my troubleshooting skills daily as a CIT Helpdesk Technician, where I support students and faculty by diagnosing hardware issues and providing network solutions. This role has sharpened my ability to think on my feet and communicate technical concepts clearly.
 
-I am currently looking for internship and new-grad opportunities in IT Operations, Infrastructure, or Systems Engineering, and I'm open to Software and AI Engineering as well. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/yong-hwan-cho/).
+I am currently looking for internship and new-grad opportunities in IT Operations, Infrastructure, or Systems Engineering, and I'm open to Software and AI Engineering as well. You can see more of my work on my [portfolio](https://yonghwancho-fawn.vercel.app/), and feel free to reach out on [LinkedIn](https://www.linkedin.com/in/yong-hwan-cho/).
 
 ## Tech Stack
 
