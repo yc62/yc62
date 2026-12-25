@@ -1,9 +1,13 @@
 <img width="100%" alt="Yong Hwan Cho, IT Operations and Infrastructure, Calvin University 2027" src="./assets/banner.svg" />
 
+<div align="center">
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://yonghwancho-fawn.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yong-hwan-cho/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/y._.hnl33/)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat&logo=Facebook&logoColor=white)](https://www.facebook.com/choyohan2002)
+
+</div>
 
 ## About Me
 I am a Computer Science senior at Calvin University (Class of 2027) with a passion for solving practical problems and delivering reliable technology solutions. I'm most interested in IT operations and infrastructure, and I'm also open to software and AI engineering roles.
