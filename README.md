@@ -1,9 +1,20 @@
 <img width="100%" alt="Yong Hwan Cho, IT Operations and Infrastructure, Calvin University 2027" src="./assets/banner.svg" />
 
+<div align="center">
+
+# Hi, I'm Yong Hwan Cho 👋 &nbsp;|&nbsp; 안녕하세요!
+
+<a href="https://github.com/yc62">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Aspiring+IT+Operations+%26+Infrastructure+Specialist;Systems+Engineering+%26+Technical+Coordination;Open+to+Software+%26+AI+Engineering+roles;CS+Senior+%40+Calvin+University+'27;Bilingual%3A+English+%2F+%ED%95%9C%EA%B5%AD%EC%96%B4" alt="Typing SVG" />
+</a>
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://yonghwancho-fawn.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yong-hwan-cho/)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/y._.hnl33/)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat&logo=Facebook&logoColor=white)](https://www.facebook.com/choyohan2002)
+![Profile views](https://komarev.com/ghpvc/?username=yc62&style=flat&color=3B82F6&label=Profile+views)
+
+</div>
 
 ## About Me
 I am a Computer Science senior at Calvin University (Class of 2027) with a passion for solving practical problems and delivering reliable technology solutions. I'm most interested in IT operations and infrastructure, and I'm also open to software and AI engineering roles.
@@ -68,3 +79,5 @@ I am currently looking for internship and new-grad opportunities in IT Operation
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=yc62&theme=swift&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yc62&theme=swift&layout=compact&langs_count=8" alt="Top languages" />
+
+<img src="https://nirzak-streak-stats.vercel.app/?user=yc62&theme=swift" alt="GitHub streak" />
