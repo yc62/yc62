@@ -77,7 +77,7 @@ I am currently looking for internship and new-grad opportunities in IT Operation
 
 ## GitHub Stats
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yc62&theme=swift&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yc62&theme=swift&layout=compact&langs_count=8" alt="Top languages" />
+<img height="165" src="./assets/stats/stats.svg" alt="GitHub stats" />
+<img height="165" src="./assets/stats/top-langs.svg" alt="Top languages" />
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=yc62&theme=swift" alt="GitHub streak" />
+<img height="165" src="./assets/stats/streak.svg" alt="GitHub streak" />
